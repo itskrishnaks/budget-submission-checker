@@ -1,8 +1,8 @@
 """Scores the checker on the public budget error benchmark (eight kinds of mistakes, and real changes that look like them).
 
-The benchmark is in https://github.com/krishnafitech/browser-lab-runner, folder benchmarks/budget_errors.
+The benchmark is in the browser-lab-runner repository, folder benchmarks/budget_errors.
 
-    git clone https://github.com/krishnafitech/browser-lab-runner ../browser-lab-runner
+    put a copy of browser-lab-runner in ../browser-lab-runner
     python bench/budget_errors.py --lab ../browser-lab-runner            the 20 test files
     python bench/budget_errors.py --lab ../browser-lab-runner --practice the 20 practice files
 

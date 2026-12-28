@@ -111,7 +111,7 @@ In short: on the demo data all three methods catch the planted errors. When some
 
 ## A harder test
 
-The demo has four kinds of mistakes and quiet data. The [budget error benchmark](https://github.com/krishnafitech/browser-lab-runner/tree/main/benchmarks/budget_errors) has eight kinds, accounts with their own noise, and 100 real changes for every 60 mistakes. Average of its 20 test files, 500 lines each:
+The demo has four kinds of mistakes and quiet data. The budget error benchmark has eight kinds, accounts with their own noise, and 100 real changes for every 60 mistakes. Average of its 20 test files, 500 lines each:
 
 | Version | F1 | Errors found | False flags for each file |
 |---|---|---|---|
@@ -154,6 +154,6 @@ The method comes from an earlier notebook experiment that tested it on the same 
 
 ## License
 
-Copyright (c) 2026 krishnafitech. All rights reserved.
+Copyright (c) 2026. All rights reserved.
 
 You may read this code and run it for your own learning and evaluation. You may not redistribute it, sell it or reuse it in other software without written permission. See [LICENSE](LICENSE).
